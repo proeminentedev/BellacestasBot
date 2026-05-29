@@ -1,0 +1,12 @@
+2026/05/29-01:50:40.970 2564 Reusing MANIFEST C:\Users\home\Desktop\CHATBOT\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/29-01:50:40.976 2564 Recovering log #131
+2026/05/29-01:50:40.994 2564 Reusing old log C:\Users\home\Desktop\CHATBOT\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000131.log 
+2026/05/29-01:52:12.531 c3c Level-0 table #136: started
+2026/05/29-01:52:12.551 c3c Level-0 table #136: 1451170 bytes OK
+2026/05/29-01:52:12.553 c3c Delete type=0 #131
+2026/05/29-01:52:26.738 1c44 Compacting 1@1 + 1@2 files
+2026/05/29-01:52:26.776 1c44 Generated table #137@1: 25544 keys, 1194510 bytes
+2026/05/29-01:52:26.777 1c44 Compacted 1@1 + 1@2 files => 1194510 bytes
+2026/05/29-01:52:26.778 1c44 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/05/29-01:52:26.778 1c44 Delete type=2 #133
+2026/05/29-01:52:26.778 1c44 Delete type=2 #136
